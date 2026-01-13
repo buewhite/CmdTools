@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+	<property name="LOG_PATTERN"
+		value="%d{yyyy-MM-dd HH:mm:ss:SSS}|%p|%m%n" />
+	<property name="MAX_FILE_SIZE" value="10MB" />
+	<appender name="consoleAppender"
+		class="ch.qos.logback.core.ConsoleAppender">
+		<encoder>
+			<Pattern>${LOG_PATTERN}</Pattern>
+		</encoder>
+	</appender>
+	<logger name="com.orcsoft.cmd" level="debug" additivity="false">
+		<appender-ref ref="consoleAppender" />
+	</logger>
+</configuration>
